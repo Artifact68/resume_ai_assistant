@@ -44,5 +44,4 @@ class AnalyzeResponse(BaseModel):
 
     @field_serializer("summary")
     def hide_summary(self, _: str) -> str:
-        """Keep generated summary internal and omit its text from the frontend payload."""
         return ""
